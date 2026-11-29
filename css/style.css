@@ -888,3 +888,111 @@ p { margin: 0; }
 .lf-result { font-family: var(--read); font-size: 22px; line-height: 1.4; background: #fdf3d6; border-radius: 16px; padding: 12px 16px; box-shadow: 0 0 0 3px #e3c27a inset; }
 .lf-result.right { background: #eaf6e4; box-shadow: 0 0 0 3px var(--good) inset; }
 .lf-score { font-family: var(--read); font-size: 21px; font-weight: 700; color: var(--bark); margin: 0; text-align: center; }
+
+/* ---------- Growing Me ---------- */
+.fh-menu.three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1150px; }
+.fh-mode-art.gm-art { display: grid; place-items: center; background: radial-gradient(circle at 50% 45%, #fff4f2, #f6d4d6); }
+.gm-mini { height: 92%; }
+.gm-mini svg, .gm-jaw svg, .gm-tooth svg { width: 100%; height: 100%; display: block; }
+.gm-jaw { width: 78%; }
+.gm-tooth { height: 74%; aspect-ratio: 1; }
+.gm-item { width: 200px; }
+.gm-item-pic { height: 96px; }
+.gm-item-pic svg { height: 100%; width: auto; }
+.gm-star { color: #e3a21a; margin-left: 4px; }
+.gm-teeth { font-size: 13px; font-weight: 700; }
+.gm-ate { display: flex; gap: 4px; }
+.gm-ate-food { width: 30px; height: 30px; border-radius: 8px; background: #f1e8d8; padding: 3px; opacity: .45; }
+.gm-ate-food.yes { background: #dff2d8; opacity: 1; box-shadow: 0 0 0 2px var(--good) inset; }
+.gm-ate-food.some { background: #fdf0d2; opacity: 1; box-shadow: 0 0 0 2px #e3b44d inset; }
+.gm-ate-food.no { background: #f7e1e1; opacity: 1; box-shadow: 0 0 0 2px #d99a9a inset; }
+.gm-ate-pic svg { width: 100%; height: 100%; display: block; }
+
+/* lab */
+.gm-preview { aspect-ratio: 1 / 1; max-height: 50vh; width: auto; max-width: 100%; background: radial-gradient(circle at 50% 42%, #fff6f3, #f3d2d4); padding: 4%; }
+.gm-preview.close { aspect-ratio: 220 / 150; padding: 3%; }
+.gm-preview svg { width: 100%; height: 100%; display: block; }
+.mm-lbl { font: 700 12px var(--read), sans-serif; fill: #8a6a58; }
+.g3 { --gc: #7d55b5; --gbg: #f2ecf9; }
+.gm-swatch { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 8px; border-radius: 14px; background: var(--paper); box-shadow: 0 0 0 2px var(--line) inset; font-weight: 700; font-size: 15px; min-width: 70px; }
+.gm-swatch.on { box-shadow: 0 0 0 4px var(--gc) inset; background: #fff; }
+.gm-swatch-dot { width: 34px; height: 34px; border-radius: 50%; background: var(--sw); box-shadow: 0 0 0 3px var(--swd) inset; }
+.gl-opt.gm-small { min-width: 84px; padding: 8px 12px; font-size: 20px; }
+.gm-eyes { display: flex; gap: 3px; height: 22px; align-items: center; }
+.gm-eye { width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px #5b3a22 inset; position: relative; }
+.gm-eye::after { content: ''; position: absolute; left: 5px; top: 5px; width: 7px; height: 7px; border-radius: 50%; background: #2b2130; }
+.gm-opt-mouth { width: 110px; height: 75px; }
+.gm-opt-mouth svg { width: 100%; height: 100%; display: block; }
+.gm-foods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.gm-food { position: relative; }
+.gm-food-pic { width: 70px; height: 70px; margin: 0 auto; }
+.gm-food-pic svg { width: 100%; height: 100%; }
+.gm-tried { position: absolute; top: 6px; right: 6px; font-size: 13px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+.gm-tried.yes { background: #dff2d8; color: #2f7a2a; }
+.gm-tried.some { background: #fdf0d2; color: #9a6a10; }
+.gm-tried.no { background: #f7e1e1; color: #a14545; }
+
+/* feeding */
+.gm-stage { position: relative; max-width: 760px; width: 100%; margin: 0 auto; aspect-ratio: 16 / 9; max-height: 52vh; border-radius: 24px; background: linear-gradient(#fdf1ec 0 72%, #ead7c3 72% 100%); box-shadow: var(--shadow); overflow: hidden; }
+.gm-mon { position: absolute; left: 8%; bottom: 6%; height: 88%; aspect-ratio: 200 / 222; }
+.gm-mon svg { width: 100%; height: 100%; display: block; }
+.gm-mon .mm-mouth { transform-box: fill-box; transform-origin: 50% 0; }
+.gm-mon.chomp .mm-mouth { animation: gmchomp .3s ease-in-out 3; }
+@keyframes gmchomp { 50% { transform: scaleY(.25); } }
+.gm-snack { position: absolute; left: 70%; top: 46%; width: 15%; aspect-ratio: 1; transition: left .6s cubic-bezier(.3, .7, .4, 1), transform .25s, opacity .25s; }
+.gm-snack svg { width: 100%; height: 100%; display: block; }
+.gm-snack.at { left: 25%; }
+.gm-snack.bite1 { transform: scale(.68); }
+.gm-snack.bite2 { transform: scale(.38); }
+.gm-snack.gone { transform: scale(0); opacity: 0; }
+.gm-snack.bounce { animation: gmbounce .35s ease-in-out 2; }
+@keyframes gmbounce { 0%, 100% { transform: translateX(0) rotate(0); } 30% { transform: translateX(18px) rotate(12deg); } 70% { transform: translateX(-6px) rotate(-6deg); } }
+.gm-crumbs { position: absolute; left: 24%; top: 80%; width: 12%; height: 10%; opacity: 0; transition: opacity .3s; background:
+  radial-gradient(circle at 20% 50%, #b98d55 3px, transparent 4px), radial-gradient(circle at 55% 30%, #b98d55 2.5px, transparent 3.5px), radial-gradient(circle at 80% 70%, #b98d55 3px, transparent 4px), radial-gradient(circle at 40% 85%, #b98d55 2px, transparent 3px); }
+.gm-crumbs.show { opacity: 1; }
+.gm-res-pic { width: 110px; height: 110px; flex: none; }
+.gm-res-pic svg { width: 100%; height: 100%; }
+.gm-super { font-weight: 800; color: #b07a0c; font-size: 20px; }
+
+/* whose teeth */
+.gm-jawrow { grid-template-columns: 360px 1fr; }
+.fg-img.gm-jawimg { aspect-ratio: 200 / 142; padding: 12px; background: #fff6f3; }
+.gm-ans { display: flex; flex-direction: column; align-items: center; gap: 4px; font-family: var(--read); font-size: 22px; font-weight: 700; }
+.gm-ans-pic { width: 76px; height: 76px; }
+.gm-ans-pic svg { width: 100%; height: 100%; }
+
+/* my teeth */
+.mt { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 22px; max-width: 1150px; width: 100%; margin: 0 auto; align-items: start; }
+.mt-left { display: flex; flex-direction: column; align-items: center; gap: 6px; position: sticky; top: 8px; }
+.mt-mapwrap { width: 100%; max-width: 470px; background: #fff6f3; border-radius: 24px; box-shadow: var(--shadow); padding: 8px; }
+.mt-mapwrap svg { width: 100%; height: auto; display: block; }
+.mt-tooth { cursor: pointer; }
+.mt-lbl { font: 800 15px var(--read), sans-serif; fill: #a05a68; }
+.mt-side { font: 700 11px var(--read), sans-serif; fill: #b08a7a; }
+.mt-key { display: flex; align-items: center; gap: 6px; font-size: 16px; font-weight: 700; }
+.mt-key-next, .mt-key-out { display: inline-block; width: 18px; height: 18px; border-radius: 5px; margin-left: 10px; }
+.mt-key-next { box-shadow: 0 0 0 2px #e39b2d inset; border: 2px dashed #e39b2d; box-shadow: none; }
+.mt-key-out { background: #fbe3e8; border: 2px dashed #d48a9a; }
+.mt-panel { display: flex; flex-direction: column; gap: 12px; }
+.mt-count { font-size: 22px; font-weight: 800; color: var(--bark); display: flex; align-items: baseline; gap: 4px; }
+.mt-big { font-size: 46px; color: #d0566d; line-height: 1; }
+.mt-card { background: var(--paper); border-radius: 22px; padding: 14px 18px 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.mt-card h3 { font-size: 24px; }
+.mt-card .muted { margin: -4px 0 0; }
+.mt-peek { width: 100%; max-width: 280px; border-radius: 16px; overflow: hidden; box-shadow: 0 0 0 2px var(--line) inset; }
+.mt-peek svg { width: 100%; height: auto; display: block; }
+.pk-tag { font: 700 12px var(--read), sans-serif; fill: #5b3a22; }
+.mt-card .tale-text { margin: 0; }
+.mt-when { display: flex; flex-direction: column; gap: 8px; }
+.mt-date { font-size: 20px; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); font-family: inherit; }
+.mt-or { font-weight: 800; color: var(--muted); align-self: center; }
+.mt-note { font-size: 17px; color: var(--muted); line-height: 1.4; margin: 0; }
+
+@media (orientation: portrait), (max-width: 900px) {
+  .fh-menu.three { grid-template-columns: 1fr 1fr; }
+  .mt { grid-template-columns: 1fr; }
+  .mt-left { position: static; }
+  .gm-jawrow { grid-template-columns: 1fr; }
+  .gm-preview { max-height: 34vh; }
+}
+@media (max-width: 640px) { .fh-menu.three { grid-template-columns: 1fr; } .gm-foods { grid-template-columns: repeat(2, 1fr); } }

@@ -36,6 +36,14 @@ export const ACTIVITIES = [
     },
   },
   {
+    id: 'me', name: 'Growing Me', color: '#d0566d',
+    load: () => import('./activities/me.js'),
+    status: s => {
+      const n = Object.keys(s.me.lost).length;
+      return n ? `${n} baby ${n === 1 ? 'tooth' : 'teeth'} out` : 'Teeth, monsters, and you';
+    },
+  },
+  {
     id: 'fishing', name: 'Fishing Hole', color: '#2a8a87',
     load: () => import('./activities/fishing.js'),
     status: s => {

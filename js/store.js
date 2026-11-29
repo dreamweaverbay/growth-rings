@@ -21,6 +21,7 @@ const DEFAULTS = () => ({
   fishing: { stocked: {}, box: [] },
   facts: { learned: {}, rounds: 0 },
   leaf: { kitchen: 0, garden: [] },
+  me: { lost: {}, monsters: [], facts: {} },
 });
 
 let state = load();

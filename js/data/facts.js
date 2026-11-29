@@ -3,12 +3,18 @@ import { ICONS, TRACKS, LEAVES } from '../factart.js';
 
 export const TOPICS = {
   trees: 'Trees', life: 'Life Cycles', weather: 'Weather', fish: 'Fish & Water',
-  animals: 'Animals', sky: 'Sky & Earth', signs: 'Tracks & Leaves',
+  animals: 'Animals', sky: 'Sky & Earth', signs: 'Tracks & Leaves', body: 'Teeth & Body',
 };
 
 const C = (id, t, q, a, f) => ({ id, t, q, a, f });
 
 export const CHOICE = [
+  C('b1', 'body', 'What is the shiny white outside of a tooth called?', ['Enamel', 'Bark', 'Shell'], 'The outside of a tooth is called enamel. It is the hardest thing in your body.'),
+  C('b2', 'body', 'What pushes a baby tooth out?', ['The grown-up tooth under it', 'Your tongue', 'The wind'], 'A grown-up tooth grows under each baby tooth. It pushes up until the baby tooth falls out.'),
+  C('b3', 'body', 'Which baby teeth usually fall out first?', ['The bottom front teeth', 'The back teeth', 'The pointy teeth'], 'The bottom front teeth usually come out first, around age 6.'),
+  C('b4', 'body', 'What are the big flat teeth in the back for?', ['Grinding food', 'Biting into apples', 'Whistling'], 'Back teeth are called molars. They grind food into tiny pieces.'),
+  C('b5', 'body', 'What are your pointy teeth called?', ['Canines', 'Molars', 'Tusks'], 'Pointy teeth are called canines. Canine means dog, and dogs have pointy teeth too.'),
+  C('b6', 'body', 'How many bones does a grown-up have?', ['206', '20', '1,000'], 'A grown-up has 206 bones. A baby has about 300, and some join together as the baby grows.'),
   C('t1', 'trees', 'How can you tell how old a cut tree was?', ['Count its rings', 'Count its leaves', 'Measure its bark'], 'A tree adds one new ring every year. Count the rings on a stump to find its age.'),
   C('t2', 'trees', 'What do leaves use to make food for the tree?', ['Sunlight', 'Moonlight', 'Wind'], 'Leaves make food from sunlight, air, and water. This is called photosynthesis.'),
   C('t3', 'trees', 'What does a wide tree ring mean?', ['A good year for growing', 'A very cold year', 'A year with no rain'], 'In a year with plenty of rain and sun, a tree grows more. So that ring is wide.'),
