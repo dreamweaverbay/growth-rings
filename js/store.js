@@ -22,6 +22,7 @@ const DEFAULTS = () => ({
   facts: { learned: {}, rounds: 0 },
   leaf: { kitchen: 0, garden: [] },
   me: { lost: {}, monsters: [], facts: {} },
+  orchard: { years: 0, seeds: {}, level: 1, served: 0, sold: 0 },
 });
 
 let state = load();

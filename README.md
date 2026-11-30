@@ -1,6 +1,6 @@
 # Growth Rings
 
-A calm home base of activities for one curious kid. Seven things to do, each one finished in a sitting, and each one ending with a small moment to share with a grown-up.
+A calm home base of activities for one curious kid. Eight things to do, each one finished in a sitting, and each one ending with a small moment to share with a grown-up.
 
 Built as a plain static site: no accounts, no tracking, no subscriptions, no AI inside. Everything is saved on the device it's used on.
 
@@ -13,6 +13,7 @@ Built as a plain static site: no accounts, no tracking, no subscriptions, no AI 
 | **Grove Grid** | Four new pattern puzzles every day: a picture grid, what comes next (pictures and numbers), the missing piece of a 3 × 3 square, and a pattern path across the grove. When all four are solved he builds a pattern with a hidden piece for a grown-up to solve. | Logic, patterns, persistence |
 | **Leaf Lab** | How plants make their own food. In Leaf Life he guesses what a plant uses, gives a leaf water, air, and sunlight one at a time and watches it make sugar, then predicts what happens when each one (and the soil) is taken away. In the Grow Lab he designs a plant (leaf size, root depth), names it, picks a summer, and sees what the food it made turns into: a sunflower's height, a pumpkin's weight, a count of tomatoes, or an oak's ring. Plants are saved to My Garden. | Science, cause and effect, reading, counting and measuring |
 | **Growing Me** | How he grows, starting with teeth. In Monster Mouth Lab he designs a friendly monster's front and back teeth, names it, and feeds it steak, fish, leaves, nuts, or a log to see what those teeth can eat. Whose Teeth? has short rounds of tooth questions, "whose teeth are these?" jaw puzzles, and sorting meat eaters from plant eaters. My Teeth is a map of his 20 baby teeth where a grown-up logs each lost tooth with its date and he can peek at the grown-up tooth coming in underneath. | Science, reading, cause and effect, his own body |
+| **The Orchard** | Fruit and how it grows. Apple Year follows one apple tree from winter to fall: he sends the bee to blossoms, predicts how many apples will grow, picks them, shares some, and cuts one open to find the star. Fruit Detective has him guess what's inside a fruit, then cut it open, including a few "vegetables" that turn out to be fruits. Fruit Stand has animal customers order fruit; the counting and adding get harder as he gets orders right. | Science, counting, adding and taking away, reading |
 | **Fishing Hole** | Stock a pond, river, lake, or the ocean with the animals that really live there: 17 kinds of fish plus sharks, stingrays, dolphins, frogs, ducks, and more. Wrong choices always come from the other kind of water (salt or fresh). In the Lure Lab, design a bait with real color patterns, name it, and test it in clear, stained, or muddy water. Saved baits get a printable bait card. | Reading, science, cause and effect |
 | **Weather Desk** | Two reports. *Right now*: look outside, compare with the real local conditions, choose what to wear, then deliver the report on air. It follows the clock, so after dark it reports on tonight and tomorrow. *Tomorrow*: check the next day's forecast, morning and afternoon, and plan what to wear. | Observation, reading, numbers, presenting, planning |
 
@@ -67,11 +68,13 @@ js/fishart.js           fish, lures, and water
 js/factart.js           life-cycle pictures, tracks, leaves
 js/plantart.js          plants, roots, and tree rings for Leaf Lab
 js/toothart.js          monsters, animal jaws, the mouth map, and the peek under a tooth
+js/fruitart.js          the apple tree through the year, fruit cut open, the fruit stand
 js/data/stories.js      Trail Tales pages, numbers, and scenes
 js/data/facts.js        Field Guide questions, sequences, sorts, and identification sets
 js/data/fish.js         fish species, waters, baits, and colors
 js/data/plants.js       Leaf Lab plants, summers, growth rules, and words
 js/data/teeth.js        Growing Me teeth rules, facts, and baby-tooth order
+js/data/fruit.js        Orchard text, fruit to cut open, fruit stand fruit and customers
 js/activities/*.js      one file per activity
 art/noto/               bundled animal pictures (Noto Emoji)
 fonts/                  Andika and Baloo 2 (SIL Open Font License)

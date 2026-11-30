@@ -44,6 +44,11 @@ export const ACTIVITIES = [
     },
   },
   {
+    id: 'orchard', name: 'The Orchard', color: '#c8412f',
+    load: () => import('./activities/orchard.js'),
+    status: s => s.orchard.years || s.orchard.served || Object.keys(s.orchard.seeds).length ? 'Apples, seeds, and a fruit stand' : 'How fruit grows',
+  },
+  {
     id: 'fishing', name: 'Fishing Hole', color: '#2a8a87',
     load: () => import('./activities/fishing.js'),
     status: s => {
